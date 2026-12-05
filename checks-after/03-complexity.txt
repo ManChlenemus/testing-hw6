@@ -1,0 +1,4 @@
+Command: python -m flake8 src --select=CCR001 --max-cognitive-complexity=7
+
+
+Exit code: 0

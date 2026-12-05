@@ -1,0 +1,6 @@
+Command: pyrefly check --config pyrefly.toml
+
+ INFO Checking project configured at `/tmp/hw6-project.7AByTA/pyrefly.toml`
+ INFO 0 errors
+
+Exit code: 0

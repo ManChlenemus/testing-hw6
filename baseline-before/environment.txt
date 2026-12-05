@@ -1,0 +1,14 @@
+Timestamp UTC: 2026-12-05T00:50:51Z
+Platform: Linux 6.6.87.2-microsoft-standard-WSL2
+Python 3.12.3
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment (build 17.0.21.1+2-1-24.04.1-Ubuntu)
+OpenJDK 64-Bit Server VM (build 17.0.21.1+2-1-24.04.1-Ubuntu, mixed mode, sharing)
+7.5.0 (flake8_cognitive_complexity: 0.1.0, mccabe: 0.7.0, pycodestyle: 2.15.0,
+pyflakes: 4.1.0) CPython 3.12.3 on Linux
+pyrefly 1.5.2
+No broken requirements found.
+SERVER_URL unset. Tests can use only the configured local server.
+State Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+Checked: temporary copy matches the original source and JARs.
+Verified: original source, tests, configuration and JARs stayed byte-for-byte identical.

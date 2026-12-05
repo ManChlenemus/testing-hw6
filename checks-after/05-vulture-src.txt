@@ -1,0 +1,4 @@
+Command: python -m vulture src vulture_whitelist.py
+
+
+Exit code: 0

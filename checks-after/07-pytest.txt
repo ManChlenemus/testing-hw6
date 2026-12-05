@@ -1,0 +1,21 @@
+Command: timeout 120s python -m pytest -p no:cacheprovider
+
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-8.1.1, pluggy-1.7.0
+rootdir: /tmp/hw6-project.7AByTA
+configfile: pytest.ini
+testpaths: tests
+plugins: platformdirs-4.14.9
+collected 72 items
+
+tests/ru/hse/client/TestServerClientSystem.py ..                         [  2%]
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py ...............  [ 23%]
+tests/ru/hse/client/TestServerlessAccountModuleData.py ................. [ 47%]
+                                                                         [ 47%]
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py ............  [ 63%]
+tests/ru/hse/client/TestServerlessClientIntegrationData.py ............. [ 81%]
+.............                                                            [100%]
+
+============================== 72 passed in 7.19s ==============================
+
+Exit code: 0

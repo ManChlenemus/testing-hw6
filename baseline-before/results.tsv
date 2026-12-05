@@ -1,0 +1,10 @@
+check	exit_code	log
+01-black	123	01-black.txt
+02-flake8	1	02-flake8.txt
+03-complexity	1	03-complexity.txt
+04-pyrefly	1	04-pyrefly.txt
+05-vulture-src	3	05-vulture-src.txt
+06-bandit-src	1	06-bandit-src.txt
+07-pytest	2	07-pytest.txt
+08-vulture-tests	3	08-vulture-tests.txt
+09-bandit-tests	1	09-bandit-tests.txt

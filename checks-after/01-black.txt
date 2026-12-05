@@ -1,0 +1,6 @@
+Command: python -m black --check --diff src tests
+
+All done! ✨ 🍰 ✨
+16 files would be left unchanged.
+
+Exit code: 0
