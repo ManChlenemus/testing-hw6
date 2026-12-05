@@ -4,3 +4,13 @@ __pycache__/
 .pytest_cache/
 checks-ci/
 /server/accounts.*
+
+# Локальные справочные материалы ДЗ 6
+/stage2-notes.md
+/baseline-before/summary.md
+/baseline-before/environment.txt
+/baseline-before/requirements-baseline.txt
+/baseline-before/source-sha256.txt
+/checks-after/environment.txt
+/checks-after/requirements-baseline.txt
+/checks-after/source-sha256.txt

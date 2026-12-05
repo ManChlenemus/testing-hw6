@@ -19,4 +19,4 @@ python scripts/run_checks.py
 
 Файл `.github/workflows/static-analysis.yml` запускает ту же цепочку на `push` и `pull_request`. Отчёт появляется в сводке запуска и в артефакте вместе с отдельными журналами. Ненулевой код проверки отражается в статусе задания. [Синтаксис workflow](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax) · [Сводка запуска](https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-commands#adding-a-job-summary)
 
-Для сравнения сохранены [вывод до исправлений](baseline-before/summary.md), [результаты после исправлений](checks-after/results.tsv) и [описание правок](stage2-notes.md). Дополнительные прогоны Vulture и Bandit по тестам записаны отдельно в этих журналах.
+Для сравнения сохранены [вывод до исправлений](baseline-before/results.tsv) и [результаты после исправлений](checks-after/results.tsv). Дополнительные прогоны Vulture и Bandit по тестам записаны отдельно в этих журналах.
